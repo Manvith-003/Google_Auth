@@ -1,0 +1,7 @@
+
+> client@0.0.0 build
+> tsc -b && vite build
+
+src/pages/Home.tsx(2,25): error TS7016: Could not find a declaration file for module '../componants/LoginButton'. 'C:/Users/Lenovo/Desktop/projects/auth/client/src/componants/LoginButton.jsx' implicitly has an 'any' type.
+src/pages/Home.tsx(3,21): error TS7016: Could not find a declaration file for module '../componants/Profile'. 'C:/Users/Lenovo/Desktop/projects/auth/client/src/componants/Profile.jsx' implicitly has an 'any' type.
+src/pages/Home.tsx(4,10): error TS1484: 'User' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
